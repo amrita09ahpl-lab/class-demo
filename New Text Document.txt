@@ -1,0 +1,23 @@
+lst1 = []
+2	lst2 = []
+3	n1=int(input("enter the no of elements in list1:"))
+4	n2=int(input("enter the no of elements in list2:"))
+5	i=0
+6	while i<n1:
+7	    a=int(input("enter even numbers:"))
+8	    if a%2==0:
+9	        lst1.append(a)
+10	        i+=1
+11	    else:
+12	        print("odd number")
+13	print(lst1)
+14	while i<n2:
+15	    b=int(input("enter odd numbers:"))
+16	    if b%2!=0:
+17	        lst2.append(b)
+18	        i+=1
+19	    else:
+20	        print("even number")
+21	print(lst2)
+22	lst2.extend(lst1)
+23	print(lst2)
